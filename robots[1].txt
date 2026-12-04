@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oj.vinhhsg.com/sitemap.xml
